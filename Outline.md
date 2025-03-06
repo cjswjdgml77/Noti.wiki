@@ -12,9 +12,9 @@ As a user, I want to track items, and when their price drops, I want to be notif
 * Notifications should be sent via email, SMS, or in-app alerts.
 * The system should store the user's tracked items and their price history.
 
-#Use Case: Track item price drops
-* Primary Actor: User (logged in)
-* Main Flow:
+# Use Case: Track item price drops
+## Primary Actor: User (logged in)
+## Main Flow:
 1. If the user is not logged in, the system redirects them to the login page.
 2. The user clicks "Add Item" and fills in the item details.
 3. The system adds the item and periodically checks its price.
